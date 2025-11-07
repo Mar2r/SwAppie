@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "SwAppie",
+    "slug": "SwAppie",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/splash-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4ECDC4"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "SwAppie necesita acceso a tu cámara para tomar fotos de los artículos que quieres intercambiar",
+        "NSPhotoLibraryUsageDescription": "SwAppie necesita acceso a tu galería para seleccionar fotos de tus artículos"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.NOTIFICATIONS",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.tuempresa.swappie",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SwAppie necesita acceso a tus fotos para que puedas publicar artículos",
+          "cameraPermission": "SwAppie necesita acceso a tu cámara para tomar fotos de tus artículos"
+        }
+      ],
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/adaptive-icon.png",
+          "color": "#4ECDC4"
+        }
+      ]
+    ],
+    "updates": {
+      "enabled": false
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7903ff83-7b69-41ee-a4af-871535971a18"
+      }
+    },
+    "owner": "mar29"
+  }
+}
